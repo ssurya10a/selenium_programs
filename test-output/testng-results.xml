@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[surya]]>
+    </line>
+    <line>
+      <![CDATA[sandeep]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-06-17T00:42:48 IST" name="Default suite" finished-at="2025-06-17T00:42:48 IST" duration-ms="101">
+    <groups>
+    </groups>
+    <test started-at="2025-06-17T00:42:48 IST" name="Default test" finished-at="2025-06-17T00:42:48 IST" duration-ms="101">
+      <class name="TestNG.SampleTest">
+        <test-method signature="demotest1()[pri:0, instance:TestNG.SampleTest@7dcf94f8]" started-at="2025-06-17T00:42:48 IST" name="demotest1" finished-at="2025-06-17T00:42:48 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[surya]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- demotest1 -->
+        <test-method signature="demotest2()[pri:0, instance:TestNG.SampleTest@7dcf94f8]" started-at="2025-06-17T00:42:48 IST" name="demotest2" finished-at="2025-06-17T00:42:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[sandeep]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- demotest2 -->
+      </class> <!-- TestNG.SampleTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

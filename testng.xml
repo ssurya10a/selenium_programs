@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="TestNG.Using_EnabledFlag"/>
+      <class name="TestNG.Using_Priority_Flag"/>
+      <class name="TestNG.Using_ThreadPoolSizeFlag"/>
+      <class name="TestNG.SampleTest"/>
+      <class name="TestNG.Using_DependsOnMethodFlag"/>
+      <class name="TestNG.Using_InvocationCountFlag"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
